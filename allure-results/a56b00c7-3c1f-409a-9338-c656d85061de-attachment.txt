@@ -1,0 +1,1 @@
+Logout functionality is verified successfully

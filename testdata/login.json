@@ -1,0 +1,14 @@
+[
+    {
+        "testname":"valid login",
+        "phonenumber":"7353465696",
+        "password":"Ramesh@7353",
+        "expected" : "Success"
+    },
+    {
+        "testname":"invalid login",
+        "phonenumber":"7353465695",
+        "password":"Ramesh@735",
+        "expected" : "Failure"
+    }
+]
